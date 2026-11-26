@@ -64,7 +64,7 @@ const PUBLICATIONS = [
     venue: "arXiv preprint, 2026", tags: ["Video Agent"] },
   { id: "2611.21392", title: "VideoNexus: Video Perception Beyond the Reasoning Context",
     authors: ["Yancheng Long","Xuanyu Zheng","Wei Chen","Luoyuan Zhang","Haoyang Xu","Bin Wen","Tingting Gao"],
-    venue: "arXiv preprint, 2026", tags: ["Video Understanding"] },
+    venue: "arXiv preprint, 2026", tags: ["Video Agent"] },
   { id: "2611.15789", title: "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
     authors: ["Xuanyu Zheng", "Luoyuan Zhang", "Yancheng Long", "Haoyang Xu", "Muxi Diao", "Yuzhe Chen", "Kaiyu Jiang", "Bin Wen", "Tingting Gao"], venue: "arXiv preprint, 2026", tags: ["Code2Video"],
     extra: [["project", "https://vibeprevisbench.github.io/"]] },
